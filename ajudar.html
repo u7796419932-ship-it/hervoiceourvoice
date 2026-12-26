@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Descobre formas seguras e transparentes de apoiar mulheres e raparigas afegãs.">
+
+    <title>Como Ajudar — Her Voice, Our Voice</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root {
+            --black: #160F12;
+            --wine: #491923;
+            --crimson: #791F35;
+            --rose: #B56B58;
+            --sand: #D8C6B4;
+            --ivory: #F1E9DF;
+            --muted: #A99B94;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: var(--black);
+            color: var(--ivory);
+            font-family: 'DM Sans', sans-serif;
+        }
+
+        header {
+            padding: 25px 8%;
+            border-bottom: 1px solid #49343A;
+        }
+
+        .logo {
+            color: var(--ivory);
+            text-decoration: none;
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+        }
+
+        .logo span {
+            color: var(--rose);
+        }
+
+        .hero {
+            padding: 110px 10% 75px;
+            text-align: center;
+            background: linear-gradient(135deg, #491923, #160F12);
+        }
+
+        .eyebrow {
+            color: var(--rose);
+            font-size: 10px;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+        }
+
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+        }
+
+        h1 {
+            font-size: clamp(45px, 7vw, 75px);
+            line-height: 1.15;
+        }
+
+        h1 em {
+            color: #D79A8A;
+        }
+
+        .intro {
+            max-width: 650px;
+            margin: 30px auto 0;
+            color: #D8C6B4;
+            line-height: 2;
+            font-size: 14px;
+        }
+
+        .campaigns {
+            padding: 90px 8%;
+        }
+
+        .section-title {
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: clamp(35px, 5vw, 55px);
+        }
+
+        .section-title h2 em {
+            color: var(--rose);
+        }
+
+        .campaign-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+        }
+
+        .campaign {
+            background: #241519;
+            border: 1px solid #49343A;
+            padding: 35px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .campaign-number {
+            color: var(--rose);
+            font-size: 11px;
+            letter-spacing: 2px;
+        }
+
+        .campaign h3 {
+            font-size: 29px;
+            margin: 20px 0;
+        }
+
+        .campaign p {
+            color: #C6B7AF;
+            font-size: 13px;
+            line-height: 1.9;
+            margin-bottom: 20px;
+        }
+
+        .proof {
+            border-left: 2px solid var(--rose);
+            padding-left: 15px;
+            margin-bottom: 25px;
+            color: var(--sand);
+            font-size: 12px;
+            line-height: 1.8;
+        }
+
+        .campaign a {
+            display: inline-block;
+            margin-top: auto;
+            padding: 15px 20px;
+            background: var(--crimson);
+            color: white;
+            text-decoration: none;
+            font-size: 10px;
+            letter-spacing: 1px;
+            transition: .3s;
+        }
+
+        .campaign a:hover {
+            background: var(--rose);
+            transform: translateY(-3px);
+        }
+
+        .transparency {
+            padding: 75px 10%;
+            background: var(--ivory);
+            color: var(--black);
+        }
+
+        .transparency h2 {
+            font-size: 40px;
+            margin-bottom: 25px;
+        }
+
+        .transparency p {
+            color: #62534E;
+            font-size: 14px;
+            line-height: 2;
+            margin-bottom: 15px;
+        }
+
+        .transparency ul {
+            padding-left: 22px;
+            color: #62534E;
+            font-size: 13px;
+            line-height: 2.2;
+        }
+
+        .back {
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--crimson);
+            text-decoration: none;
+            font-size: 11px;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 55px 20px;
+            color: var(--muted);
+            font-size: 10px;
+            line-height: 2.5;
+        }
+
+        @media (max-width: 650px) {
+
+            .campaign-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero {
+                padding: 90px 7% 65px;
+            }
+
+            .campaigns {
+                padding: 65px 6%;
+            }
+
+            .campaign {
+                padding: 28px;
+            }
+
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="logo">
+        Her Voice, Our Voice<span>.</span>
+    </a>
+</header>
+
+
+<!-- INTRODUÇÃO -->
+
+<section class="hero">
+
+    <p class="eyebrow">FAZ PARTE DA MUDANÇA</p>
+
+    <h1>
+        A solidariedade<br>
+        pode transformar <em>vidas.</em>
+    </h1>
+
+    <p class="intro">
+        Existem mulheres e raparigas afegãs que continuam
+        a lutar pelo acesso à educação, à segurança e
+        à independência.
+
+        Conhece algumas iniciativas que trabalham para
+        apoiar estas mulheres e descobre como podes contribuir.
+    </p>
+
+</section>
+
+
+<!-- CAMPANHAS -->
+
+<section class="campaigns">
+
+    <div class="section-title">
+
+        <p class="eyebrow">01 / FORMAS DE AJUDAR</p>
+
+        <h2>
+            O teu apoio pode<br>
+            fazer a <em>diferença.</em>
+        </h2>
+
+    </div>
+
+
+    <div class="campaign-grid">
+
+
+        <!-- SAHAR EDUCATION -->
+
+        <article class="campaign">
+
+            <span class="campaign-number">01 / EDUCAÇÃO</span>
+
+            <h3>Sahar Education</h3>
+
+            <p>
+                A Sahar Education trabalha para garantir
+                que raparigas afegãs continuem a ter
+                oportunidades de aprendizagem.
+
+                Apoia programas educativos e iniciativas
+                que ajudam a construir um futuro com mais
+                oportunidades.
+            </p>
+
+            <div class="proof">
+                <strong>Prova de credibilidade</strong><br>
+                Campanha disponível na GlobalGiving,
+                com indicação de verificação desde 2010
+                e classificação Top Ranked.
+            </div>
+
+            <a href="https://training.globalgiving.org/projects/sahar-education/donate/"
+               target="_blank" rel="noopener noreferrer">
+                CONHECER E APOIAR ↗
+            </a>
+
+        </article>
+
+
+        <!-- BAMYAN FOUNDATION -->
+
+        <article class="campaign">
+
+            <span class="campaign-number">02 / EDUCAÇÃO</span>
+
+            <h3>Bamyan Foundation</h3>
+
+            <p>
+                Através de projetos educativos,
+                a Bamyan Foundation procura apoiar
+                o acesso das raparigas afegãs à educação
+                e a novas oportunidades.
+            </p>
+
+            <div class="proof">
+                <strong>Prova de credibilidade</strong><br>
+                Projeto publicado na GlobalGiving,
+                com indicação de verificação desde 2018.
+            </div>
+
+            <a href="https://www.globalgiving.org/projects/supporting-girls-education-in-afghanistan/donate/"
+               target="_blank" rel="noopener noreferrer">
+                CONHECER E APOIAR ↗
+            </a>
+
+        </article>
+
+
+        <!-- MADRE -->
+
+        <article class="campaign">
+
+            <span class="campaign-number">03 / PROTEÇÃO</span>
+
+            <h3>MADRE</h3>
+
+            <p>
+                O Afghan Women and Girls Survival Fund
+                apoia iniciativas relacionadas com
+                a proteção e sobrevivência de mulheres
+                e raparigas afegãs.
+            </p>
+
+            <div class="proof">
+                <strong>Prova de credibilidade</strong><br>
+                Campanha na GlobalGiving com indicação
+                de verificação desde 2008 e visita
+                ao projeto.
+            </div>
+
+            <a href="https://www.globalgiving.org/projects/afghan-women-and-girls-survival-fund/donate/"
+               target="_blank" rel="noopener noreferrer">
+                CONHECER E APOIAR ↗
+            </a>
+
+        </article>
+
+
+        <!-- PYECSO -->
+
+        <article class="campaign">
+
+            <span class="campaign-number">04 / APRENDIZAGEM ONLINE</span>
+
+            <h3>PYECSO</h3>
+
+            <p>
+                Esta organização afegã desenvolve
+                um programa de aprendizagem online
+                para mulheres e raparigas.
+
+                As contribuições destinam-se a recursos
+                educativos, computadores, internet
+                e acompanhamento por mentoras.
+            </p>
+
+            <div class="proof">
+                <strong>Prova de credibilidade</strong><br>
+                A organização declara estar registada
+                no Ministério da Economia do Afeganistão,
+                com o número 1201, e realizar auditorias anuais.
+            </div>
+
+            <a href="https://www.pyecso.org.af/donations/online-learning-girls-women"
+               target="_blank" rel="noopener noreferrer">
+                CONHECER E APOIAR ↗
+            </a>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+<!-- TRANSPARÊNCIA -->
+
+<section class="transparency">
+
+    <p class="eyebrow">02 / ANTES DE FAZER UM DONATIVO</p>
+
+    <h2>A confiança também importa.</h2>
+
+    <p>
+        Queremos que cada pessoa possa ajudar de forma
+        consciente e informada. Por isso, reunimos
+        iniciativas com informações institucionais
+        e indicadores de verificação disponíveis.
+    </p>
+
+    <p>
+        Antes de fazer qualquer contribuição,
+        recomendamos que:
+    </p>
+
+    <ul>
+
+        <li>Consultes a página oficial da organização.</li>
+
+        <li>Verifiques o registo institucional e os relatórios financeiros disponíveis.</li>
+
+        <li>Confirmes quem recebe efetivamente o dinheiro.</li>
+
+        <li>Leias os objetivos e a utilização prevista dos donativos.</li>
+
+        <li>Utilizes apenas os canais oficiais de pagamento.</li>
+
+        <li>Desconfies de pedidos de transferência para contas pessoais sem documentação comprovativa.</li>
+
+    </ul>
+
+    <p>
+        A inclusão de uma iniciativa nesta página não constitui
+        uma garantia absoluta nem significa que o projeto
+        tenha sido auditado independentemente por
+        Her Voice, Our Voice.
+    </p>
+
+    <a href="index.html" class="back">
+        ← VOLTAR AO PROJETO
+    </a>
+
+</section>
+
+
+<footer>
+
+    <p>HER VOICE, OUR VOICE.</p>
+
+    <p>
+        A história dela. A voz dela.
+        A nossa responsabilidade.
+    </p>
+
+    <p>© 2026 Her Voice, Our Voice. · Projeto educativo</p>
+
+</footer>
+
+</body>
+</html>
+
