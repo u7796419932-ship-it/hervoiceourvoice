@@ -65,10 +65,6 @@ a {
     white-space: nowrap;
 }
 
-.logo span {
-    color: var(--rose);
-}
-
 .navigation {
     display: flex;
     gap: 30px;
