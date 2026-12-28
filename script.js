@@ -1,6 +1,7 @@
+
 // ==========================================
 // HERVOICEOURVOICE
-// Navegação e animações
+// Navegação, animações e redes sociais
 // ==========================================
 
 
@@ -74,10 +75,33 @@ if ("IntersectionObserver" in window) {
 
 
 // ==========================================
-// 3. INICIAR O SITE
+// 3. REDES SOCIAIS - INSTAGRAM
+// ==========================================
+
+function setupInstagram() {
+
+    const instagramLink = document.querySelector(".instagram-link");
+
+    if (instagramLink) {
+
+        instagramLink.href = "https://www.instagram.com/hervoice_ourvoice/";
+
+        instagramLink.target = "_blank";
+
+        instagramLink.rel = "noopener noreferrer";
+
+    }
+
+}
+
+
+// ==========================================
+// 4. INICIAR O SITE
 // ==========================================
 
 function startWebsite() {
+
+    setupInstagram();
 
     console.log("HerVoiceOurVoice is ready.");
 

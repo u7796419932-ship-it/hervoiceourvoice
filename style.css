@@ -597,6 +597,61 @@ h2 em {
     color: white;
 }
 
+/* SOCIAL MEDIA - INSTAGRAM */
+
+.social {
+    text-align: center;
+    background: var(--wine);
+    position: relative;
+    overflow: hidden;
+}
+
+.social h2 {
+    font-size: clamp(42px, 6vw, 75px);
+}
+
+.social h2 em {
+    color: #D79A8A;
+}
+
+.social-description {
+    max-width: 550px;
+    margin: 30px auto;
+    color: #D8C6B4;
+    font-size: 14px;
+    line-height: 2;
+}
+
+.instagram-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-top: 25px;
+    padding: 20px 30px;
+    border: 1px solid rgba(255,255,255,.3);
+    color: var(--ivory);
+    text-decoration: none;
+    font-size: 13px;
+    letter-spacing: 1px;
+    transition: .35s;
+}
+
+.instagram-link:hover {
+    background: var(--crimson);
+    border-color: var(--rose);
+    transform: translateY(-5px);
+}
+
+.instagram-icon {
+    font-size: 25px;
+}
+
+.instagram-arrow {
+    color: #D79A8A;
+    font-size: 18px;
+}
+
 /* FOOTER */
 
 footer {
@@ -748,6 +803,15 @@ footer p {
     .sources h2 {
         font-size: 40px;
     }
+
+    /* INSTAGRAM MOBILE */
+
+    .instagram-link {
+        gap: 12px;
+        padding: 17px 20px;
+        font-size: 11px;
+    }
+
 }
 
 @media (prefers-reduced-motion: reduce) {
